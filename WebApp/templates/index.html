@@ -1,0 +1,21 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Fake Review Detector — Test</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>body{font-family:system-ui,Segoe UI,Arial;line-height:1.4;margin:24px}textarea{width:100%;height:140px;padding:8px}button{padding:8px 12px;font-size:16px}.card{max-width:900px;margin:20px auto;padding:18px;border:1px solid #eee;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.04)}</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Fake Review Detector</h1>
+    <form method="post" action="/predict">
+      <label for="review">Paste a review here:</label><br/>
+      <textarea id="review" name="review">The product works well and arrived on time.</textarea>
+      <br/><br/>
+      <button type="submit">Check Review</button>
+    </form>
+    <p style="color:gray;margin-top:12px">If this page is blank, check server logs and then try `curl http://127.0.0.1:5000/`.</p>
+  </div>
+</body>
+</html>

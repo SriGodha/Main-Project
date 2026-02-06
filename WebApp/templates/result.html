@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Fake Review Detector — Result</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>body{font-family:system-ui,Segoe UI,Arial;margin:24px}.card{max-width:900px;margin:20px auto;padding:18px;border:1px solid #eee;border-radius:8px}.meta{color:#666;font-size:14px}.label{font-weight:700;font-size:20px;margin-top:8px}</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Result</h1>
+    <p class="meta">Original review:</p>
+    <blockquote style="background:#fafafa;padding:12px;border-left:4px solid #ddd">{{ review|e }}</blockquote>
+    <p class="meta">Prediction:</p>
+    <div class="label">{{ label }}</div>
+    <p>Confidence: <strong>{{ confidence }}%</strong></p>
+    <form method="get" action="/"><button type="submit">Check another review</button></form>
+  </div>
+</body>
+</html>
